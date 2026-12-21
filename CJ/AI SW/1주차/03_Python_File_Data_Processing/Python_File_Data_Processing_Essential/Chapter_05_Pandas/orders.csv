@@ -1,0 +1,13 @@
+order_id,product_id,product,quantity,price,memo
+00123,P01,Keyboard,2,35000,긴급
+1002,P02,Mouse,3,20000,NA
+1003,P03,Monitor,1,250000,설치 요청
+1004,P01,Keyboard,1,35000,
+1005,P02,Mouse,NA,20000,
+1006,P03,Monitor,,250000,
+1007,P02,Mouse,-2,20000,
+ 1004 ,P01,Keyboard,3.0,35000,
+1009,P04,USB Cable,1,0,무료
+,P02,Mouse, 1 ,20000,
+ ,P02,Mouse,0,20000,
+1012,P02,Mouse,03,20000,

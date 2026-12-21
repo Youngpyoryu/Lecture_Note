@@ -1,0 +1,4 @@
+order_id,product,quantity,price
+1001,Keyboard,2
+1002,Mouse,3,
+1003,Monitor,1,250000,extra

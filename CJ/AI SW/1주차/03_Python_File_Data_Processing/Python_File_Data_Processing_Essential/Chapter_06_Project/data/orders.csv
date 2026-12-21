@@ -1,0 +1,10 @@
+order_id,product,quantity,price
+1001,Keyboard,2,35000
+1002,Mouse,3,20000
+1003,Monitor,1,250000
+1004,Keyboard,1,35000
+1005,Mouse,-2,20000
+1006,Monitor,2,250000
+1007,Keyboard,three,35000
+1008,Mouse,,20000
+1009,USB Cable,1,0

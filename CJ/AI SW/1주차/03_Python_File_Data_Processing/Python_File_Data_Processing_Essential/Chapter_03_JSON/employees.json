@@ -1,0 +1,28 @@
+{
+    "company": "ABC",
+    "employees": [
+        {
+            "name": "김민수",
+            "skills": [
+                "Python",
+                "SQL"
+            ]
+        },
+        {
+            "name": "이서연",
+            "skills": [
+                "Python",
+                "Java"
+            ]
+        },
+        {
+            "name": "박준호",
+            "skills": [
+                "Python",
+                "Docker",
+                "FastAPI",
+                "Python"
+            ]
+        }
+    ]
+}
